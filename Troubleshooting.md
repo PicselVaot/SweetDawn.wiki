@@ -20,6 +20,10 @@
 
 **Service started but `bind` fails with "Address already in use"** — Another instance is running. A socket left over by a crash is replaced automatically; a socket still in use, or a regular file at that path, is never removed.
 
+**The buttons of the AML005 do nothing** — The AML005 ignores its own buttons while a Bluetooth connection is open, and the service keeps it open. Stop the service (`sudo systemctl stop sweetdawn`) to use them, or use any client instead. See [docs/PROTOCOL.md](https://github.com/PicselVaot/SweetDawn/blob/main/docs/PROTOCOL.md#display-and-buttons).
+
+**The display is faint and the brightness setting changes nothing** — On the test device, no value of `Settings/Display brightness` had a visible effect (to be confirmed on other units). If the display goes completely dark, unplugging the AML005 for a few seconds brings it back.
+
 **The web page does not open** — Check `journalctl -u sweetdawn | grep -i web`: the service says on which address it listens, or why it could not (port already used, missing capability). `SWEETDAWN_HTTP=off` disables it. See [Web page](Web-page).
 
 **The infrared remote misses some presses** — With the `audio` receiver, keep the sensor out of direct sunlight and away from LED lamps, which add noise; the decoder rejects doubtful frames rather than risk a wrong action, so a second press usually works. `"debug_file"` in `config/ir.json` records every burst received. See [Infrared remote](Infrared-remote).
