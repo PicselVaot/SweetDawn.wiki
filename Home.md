@@ -18,5 +18,5 @@ SweetDawn controls the **AML005 sunrise alarm clock** over Bluetooth from Linux,
 
 ## Reference, kept with the code
 
-- [docs/COMMANDS.md](https://github.com/PicselVaot/SweetDawn/blob/main/docs/COMMANDS.md) — every command, with its values and limits (in French).
-- [docs/PROTOCOL.md](https://github.com/PicselVaot/SweetDawn/blob/main/docs/PROTOCOL.md) — the AML005 Bluetooth protocol, recovered from the original Android app and checked on the device (in French).
+- [docs/COMMANDS.md](https://github.com/PicselVaot/SweetDawn/blob/main/docs/COMMANDS.md) — every command, with its values and limits.
+- [docs/PROTOCOL.md](https://github.com/PicselVaot/SweetDawn/blob/main/docs/PROTOCOL.md) — the AML005 Bluetooth protocol, recovered from the original Android app and checked on the device.
